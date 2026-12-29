@@ -1,0 +1,16 @@
+KletkaGigaBase2026-IV.kba — derivative work (modified version) of
+Lumbra's Gigabase OTB Complete, version 2026-12-01,
+https://lumbrasgigabase.com/ (download page), downloaded 2026-12-26.
+Data author: Lumbra.
+
+License: Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0), https://creativecommons.org/licenses/by-nc/4.0/
+
+Changes: PGN -> .kbf: header normalization, VACUUM, zstd level 22 (packed into a
+single .kba file). The set and content of games were not modified.
+
+Terms: non-commercial use only, with attribution to the data author (Lumbra).
+Commercial use requires a separate license from the data author.
+
+Non-commercial use only. No additional restrictions may be applied.
+GPL-3.0 applies to the Kletka source code only and not to this data.
