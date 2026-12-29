@@ -1,3 +1,6 @@
+🌐 **English** | [Русский](README.ru.md) | [中文](README.zh.md)
+
+
 # KletkaGigaBase
 
 Ready-to-use chess database for [Kletka](https://github.com/AndreyKhrypach/Kletka) 2.0+
